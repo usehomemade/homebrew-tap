@@ -1,6 +1,6 @@
 cask "needs-you" do
-  version "1.6.0"
-  sha256 "fbe0fca224e4e53262cb9cc54660e018924458f8e85092be750c41f5fb0156c3"
+  version "1.7.0"
+  sha256 "e9f18292db2c877d86ef8189835e443f959f942c4d2feac63c02d3dd873af821"
 
   url "https://github.com/usehomemade/needs-you/releases/download/v#{version}/NeedsYou-#{version}.zip"
   name "Needs You"
