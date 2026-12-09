@@ -2,26 +2,26 @@
 class Homemade < Formula
   desc "Command-line interface for homemade.dev"
   homepage "https://homemade.dev"
-  version "2.9.4"
+  version "2.9.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/usehomemade/homemade/releases/download/v2.9.4/homemade-darwin-arm64"
-      sha256 "843f5e17b693fec85cdbb1b3f15d41951f75a5e3c1c6da6235a4fb7c87c9fd5f"
+      url "https://github.com/usehomemade/homemade/releases/download/v2.9.5/homemade-darwin-arm64"
+      sha256 "51007f872e8b85f0026af79f2daf085df07dcdf911011d607d551e48cae54b84"
     else
-      url "https://github.com/usehomemade/homemade/releases/download/v2.9.4/homemade-darwin-x64"
-      sha256 "3107617075127fccf4cdf94d9b76a853e5ea9dd65f4a3e592f53e05a24da3c2a"
+      url "https://github.com/usehomemade/homemade/releases/download/v2.9.5/homemade-darwin-x64"
+      sha256 "32d2e124316960ba744118090ea8efa41cec20b4b465015705ed0e03a88c8c40"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/usehomemade/homemade/releases/download/v2.9.4/homemade-linux-arm64"
-      sha256 "8112ce87e396caf29e80fe243a5ed657ffdfa0ade2fd219ca20c4ca48b18e703"
+      url "https://github.com/usehomemade/homemade/releases/download/v2.9.5/homemade-linux-arm64"
+      sha256 "6da50bb043b67a78f03b74602461a440843f1c2d54b5a22733c52b9ff0b7b64d"
     else
-      url "https://github.com/usehomemade/homemade/releases/download/v2.9.4/homemade-linux-x64"
-      sha256 "748e0b409d2279e9c400c3e0ead51b7a4b7415540b39a5e799967cad39cf4026"
+      url "https://github.com/usehomemade/homemade/releases/download/v2.9.5/homemade-linux-x64"
+      sha256 "bf39078e02ab0fa274ce4c09f29aa3e03d602ff97a0d868161f19b2d49f3f711"
     end
   end
 
